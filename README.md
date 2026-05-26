@@ -1,9 +1,15 @@
 # 2026 Census Non-Response Follow-Up (NRFU) Assistant 🇨🇦
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://census-ag4xsyc3xuomjavcngafpd.streamlit.app/)
+
 An interactive web application designed for field interviewers conducting the 2026 Census of Population. This tool helps enumerators quickly navigate complex field workflows, reference official scripts, evaluate household eligibility, and determine accurate outcome logging codes while on the go.
 
 The core logic, interview scripts, definitions, and outcome codes in this application are strictly based on the official reference sheet: **2026-55R-ENG.pdf**.
 
+---
+
+## 🚀 Live Application
+👉 **[Access the Enumerator Helper App Here](https://census-ag4xsyc3xuomjavcngafpd.streamlit.app/)**
 ---
 
 ## ⚙️ Features
